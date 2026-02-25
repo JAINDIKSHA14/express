@@ -1,0 +1,15 @@
+{
+  "name": "project_01",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "project_01/index.js",
+  "scripts": {
+    "start": "node project_01/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
